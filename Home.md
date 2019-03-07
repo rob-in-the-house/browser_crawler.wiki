@@ -2,7 +2,7 @@ Welcome to the browser_crawler wiki!
 
 # webserver.js
 ## Description: A simple browser crawler based on phantomjs webserver(简介：基于phantomjs webserver的简易浏览器爬虫)
-### How to run it? 如何运行它？
+### How to  it? 如何使用它？
 Execute command line in shell:(执行命令行)
 
 _./phantomjs webserver.js `<`port`>`_
