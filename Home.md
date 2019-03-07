@@ -17,7 +17,7 @@ Moreover, it could be used to do login by sending click event with css selector,
 
 # sina_weibo.js
 ## 简介：用来抓取新浪微博关注账号的实时消息
-### 基于slimerjs（Firefox)，自动登录，自动执行3s定期轮训点击新消息提示，触发ajax数据并获取更新的微博消息，正则匹配出其中的JSON格式的结构化数据，输出至标准输出或下游处理。
+### 基于slimerjs（Firefox)，自动登录并执行3s定期点击新消息提示，触发ajax数据并获取更新的微博消息，正则匹配出其中的JSON格式的结构化数据，输出至标准输出或下游处理。
 
 命令行：slimerjs --headless --debug=false weibo.js '{"username":"xxxx","password":"xxxx"}' 2>/dev/null
 
