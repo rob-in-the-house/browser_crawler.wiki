@@ -5,7 +5,7 @@ Welcome to the browser_crawler wiki!
 ### 如何运行它？How to run it?
 执行命令行:(Execute command line in shell)
 
-_./phantomjs webserver.js <port>_
+_./phantomjs webserver.js `port`_
 
 然后通过浏览器或者curl直接发起抓取请求：(Then open it in browser or by curl)
 
